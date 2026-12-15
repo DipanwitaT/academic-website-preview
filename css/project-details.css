@@ -1,0 +1,50 @@
+/* Project-specific styling; shares the maroon and warm-neutral site palette. */
+.funded-research { margin: 30px 0 42px; }
+.funded-section-heading { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 8px 18px; margin-bottom: 12px; }
+.funded-section-heading .section-heading { margin: 0 0 10px; }
+.project-jump { margin: 0 0 10px; }
+.funded-project { border-top: 3px solid var(--wine); padding: 27px 28px; margin-bottom: 23px; scroll-margin-top: 18px; }
+.funded-header { display: flex; justify-content: space-between; align-items: flex-start; gap: 16px 30px; margin-bottom: 23px; }
+.funded-header > div:first-child { flex: 1; min-width: 0; }
+.funded-header h3 { font-family: Georgia, "Times New Roman", serif; font-size: 32px; font-weight: 500; color: var(--wine); margin: 0 0 7px; }
+.project-full-name { font-size: 17px; color: var(--ink); margin: 0; line-height: 1.5; }
+.project-status { display: flex; flex-direction: column; align-items: flex-end; gap: 5px; flex: 0 1 36%; }
+.status-label { display: inline-block; font-size: 12px; font-weight: 650; color: #555b61; background: #f2f1ef; border: 1px solid #d6d3d0; border-radius: 4px; padding: 4px 9px; }
+.status-label.ongoing { color: #315a46; background: #f0f7f2; border-color: #b6d2bf; }
+.project-period { color: var(--muted); font-size: 13px; font-weight: 600; text-align: right; }
+.funding-facts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); margin: 0 0 25px; padding: 0; column-gap: 22px; background: var(--warm); border: 1px solid var(--line); border-radius: 5px; }
+.funding-facts > div { min-width: 0; padding: 12px 16px; border-bottom: 1px solid var(--line); }
+.funding-facts dt { font-size: 12px; font-weight: 650; color: var(--wine); margin: 0 0 3px; }
+.funding-facts dd { font-size: 14.5px; margin: 0; line-height: 1.48; overflow-wrap: anywhere; }
+.project-body h4 { border-bottom: 1px solid var(--line); padding-bottom: 6px; margin: 23px 0 12px; }
+.project-body p { font-size: 15.5px; line-height: 1.72; }
+.project-list { margin: 8px 0 16px; }
+.project-list li { font-size: 15px; margin-bottom: 7px; }
+.task-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; margin-bottom: 17px; }
+.task-card { background: white; border: 1px solid var(--line); border-left: 3px solid var(--gold); border-radius: 4px; padding: 16px; min-width: 0; }
+.task-card h5 { margin: 0 0 9px; font-weight: 700; font-size: 13px; color: var(--wine); }
+.task-card p { margin: 0 0 7px; font-size: 15px; font-weight: 650; }
+.task-card p.task-detail { margin: 0; font-size: 14px; font-weight: 400; color: var(--muted); }
+.project-outcome { padding: 15px 17px; background: var(--warm); border-left: 3px solid var(--gold); margin-top: 23px; border-radius: 3px; }
+.project-outcome h4 { padding: 0; border: 0; margin: 0 0 7px; font-size: 16px; }
+.project-outcome p { margin: 0; font-size: 14px; }
+.project-footer { border-top: 1px solid var(--line); padding-top: 16px; margin-top: 24px; }
+.project-website { gap: 9px; }
+.project-framework { width: min(670px, 100%); background: white; border: 1px solid var(--line); padding: 16px; margin: 22px auto 0; border-radius: 5px; }
+.project-framework img { display: block; width: 100%; height: auto; }
+.project-framework figcaption { font-size: 13px; color: var(--muted); padding-top: 10px; }
+.collaboration-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 13px; margin-top: 17px; }
+.collaboration-grid article { background: var(--paper); border: 1px solid var(--line); border-radius: 4px; padding: 14px; min-width: 0; }
+.collaboration-grid h4 { font-size: 16px; line-height: 1.3; margin: 0 0 8px; }
+.collaboration-grid p { font-size: 14px; line-height: 1.5; margin: 0; }
+.collaboration-grid .collab-affiliation { font-size: 12.5px; color: var(--muted); margin: 0 0 7px; }
+@media (max-width: 850px) { .collaboration-grid {grid-template-columns: repeat(2,minmax(0,1fr));} }
+@media (max-width: 640px) {
+  .funded-project { padding: 18px 15px; }
+  .funded-header { flex-direction: column; gap: 12px; }
+  .funded-header h3 { font-size: 28px; }
+  .project-status { align-items: flex-start; }
+  .project-period { text-align: left; }
+  .funding-facts, .task-grid, .collaboration-grid { grid-template-columns: 1fr; }
+  .funding-facts > div { padding: 10px 12px; }
+}
